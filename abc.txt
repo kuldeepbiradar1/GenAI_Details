@@ -65,4 +65,5 @@
    65  git branch -M main
    66  git remote add origin https://github.com/kuldeepbiradar1/GenAI_Details.git
    67  git push -u origin main
-   68  history>>abc.txt
+
+
