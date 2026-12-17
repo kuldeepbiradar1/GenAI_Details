@@ -1,0 +1,68 @@
+    1  git
+    2  ls
+    3  cd Downloads/
+    4  cd Ganesh_Data
+    5  ls
+    6  git --version
+    7  git config
+    8  git clone https://github.com/kuldeepbiradar1/GenAI_Details.git
+    9  ls
+   10  cd GenAI_Details/
+   11  ls
+   12  cd ..
+   13  cd Ganesh_Data/
+   14  ls
+   15  cd Git_GitHub/
+   16  git init
+   17  ls
+   18  git status 
+   19  git add .
+   20  git commit -m "git intro"
+   21  git config --global user.email "biradarkuldeep@gmail.com"
+   22  git config --global user.name "kuldeepbiradar1"
+   23  git commit -m "git intro"
+   24  git log --oneline
+   25  git push 
+   26  ssh-keygen -t ed25519 -C "biradarkuldeep@gmail.com"
+   27  cat ~/.ssh/id_ed25519.pub
+   28  gh repo create Ganesh_Data --private    --source=. --push
+   29  git remote add origin    git@github.com:ganesh/Ganesh_Data.git
+   30  git remote add origin https://github.com/kuldeepbiradar1/GenAI_Details.git
+   31  git branch -M main
+   32  git push -u origin main
+   33  git remote add origin https://github.com/kuldeepbiradar1/GenAI_Details.git
+   34  git branch -M main
+   35  git push -u origin main
+   36  exit
+   37  ls
+   38  cd Downloads/
+   39  cd Ganesh_Data/Ganesh_Data/Git_GitHub/
+   40  cd ..
+   41  ls
+   42  cd archive/
+   43  git remote add origin https://github.com/kuldeepbiradar1/GenAI_Details.git
+   44  git branch -M main
+   45  git push -u origin main
+   46  git remote add origin https://github.com/kuldeepbiradar1/GenAI_Details.git
+   47  ls
+   48  git config --global user.name  "kuldeepbiradar1"
+   49  git config --global user.email "biradarkuldeep@gmail.com"
+   50  git init
+   51  git remote add origin https://github.com/kuldeepbiradar1/GenAI_Details.git
+   52  git remote add origin https://github.com/kuldeepbiradar1/GenAI_Details.git
+   53  git branch -M main
+   54  git push -u origin main
+   55  git branch -M main
+   56  git push -u origin main
+   57  git commit -c "dummy code"
+   58  git status
+   59  git add .
+   60  git commit -c "dummy code"
+   61  echo "# GenAI_Details" >> README.md
+   62  git init
+   63  git add README.md
+   64  git commit -m "first commit"
+   65  git branch -M main
+   66  git remote add origin https://github.com/kuldeepbiradar1/GenAI_Details.git
+   67  git push -u origin main
+   68  history>>abc.txt
